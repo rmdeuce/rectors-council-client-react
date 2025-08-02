@@ -1,0 +1,58 @@
+.container {
+    height: 241px;
+}
+
+.topLine {
+    height: 48px;
+    background-color: #186CAA;
+}
+
+.contact {
+    height: 100%;
+    padding-left: 241px;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.title {
+    height: 119px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+}
+
+.logoTitle {
+    display: flex;
+    align-items: center;
+    color: #186CAA;
+    font-size: 36px;
+    font-weight: 500;
+    max-width: 362px;
+}
+
+@media (max-width: 1250px) {
+    .contact {
+        padding-left: 120px;
+    }
+
+    .logoTitle {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 650px) {
+    .contact {
+        padding-left: 50px;
+    }
+
+    .logoTitle {
+        font-size: 18px;
+    }
+}

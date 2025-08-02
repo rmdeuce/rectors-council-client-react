@@ -1,0 +1,19 @@
+.photoContainer {
+    position: relative;
+}
+
+.rightBlock {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.leftBlock {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.photo {
+    position: absolute;
+}

@@ -1,0 +1,9 @@
+.container {
+    border-top: 2px solid rgba(77, 137, 191, .69);
+    border-bottom: 2px solid rgba(77, 137, 191, .69);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    width: 1680px;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,21 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+}
+
+.centralContainer {
+  display: flex;
+  justify-content: center;
+  padding-top: 105px;
+  padding-bottom: 90px;
+  padding-left: 120px;
+  padding-right: 120px;
+}
+
+.content {
+
+}

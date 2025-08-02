@@ -1,0 +1,150 @@
+.container {
+    height: 74px;
+    border-top: 2px solid rgba(77, 137, 191, .69);
+    border-bottom: 2px solid rgba(77, 137, 191, .69);
+    display: flex;
+}
+
+.linksContainer {
+    height: 100%;
+    display: flex;
+    width: 80%;
+    padding-left: 240px;
+    column-gap: 87px;
+}
+
+.searchContainer {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+}
+
+.searchButton {
+    width: 122px;
+    height: 44px;
+    background-color: #186CAA;
+    border-radius: 10px;
+    box-shadow: none;
+    border: none;
+    cursor: pointer;
+}
+
+.buttonContentWrapper {
+    display: flex;
+}
+
+.searchIcon {
+    display: flex;
+    align-items: center;
+    padding-left: 13px;
+    padding-right: 8px;
+}
+
+.searchTitle {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.linksDropdown {
+    height: 100%;
+    align-items: center;
+    display: none;
+}
+
+.linksDropdownButton {
+    width: 120px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: none;
+    border: none;
+    cursor: pointer;
+    background-color: #186CAA;
+}
+
+.dropdownButtonIconContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.whiteLine {
+    height: 8px;
+    width: 80px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+}
+
+.searchLinkContainer {
+    display: flex;
+    justify-content: left;
+}
+
+.dropdownContent {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    position: absolute;
+    z-index: 1;
+    min-width: 100px;
+    top: 240px;
+    left: 60px;
+    background-color: rgba(24, 108, 170, 0.7);
+    border-radius: 5px;
+}
+
+.dropdownContent a {
+    color:#FFFFFF;
+}
+
+@media (max-width: 1250px) {
+    .linksContainer {
+        width: 80%;
+    }
+    
+    .searchContainer {
+        width: 20%;
+    }
+}
+
+@media (max-width: 650px) {
+    .searchContainer {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .linksContainer {
+        display: none;
+    }
+
+    .linksDropdown {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .searchButton {
+        width: 120px;
+        height: 60px;
+    }
+
+    .searchLinkContainer {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .searchIcon {
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 5px;
+    }
+
+    .searchTitle {
+        display: none;
+    }
+}

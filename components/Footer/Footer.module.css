@@ -1,0 +1,108 @@
+.container {
+    min-height: 427px;
+    background-color: #186CAA;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+
+.copyright {
+    border-top: 1px solid #D9D9D9;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+
+.content {
+    height: 360px;
+    display: flex;
+}
+
+.left {
+    width: 50%;
+    padding-top: 50px;
+    padding-left: 120px;
+    padding-right: 50px;
+}
+
+.right {
+    width: 50%;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 120px;
+}
+
+.title {
+   color: #FFFFFF; 
+   font-weight: 500;
+   font-size: 32px;
+   border-bottom: 1px solid #FFFFFF;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    padding-top: 25px;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    padding-top: 25px;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 500;
+    font-size: 24px;
+    row-gap: 25px;
+}
+
+.contactRow {
+    display: flex;
+}
+
+.contactRow img {
+    padding-right: 15px;
+}
+
+.link {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .container {
+        min-height: 600px;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .content {
+        height: 550px;
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+        padding: 10px;
+    }
+    
+    .right {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        padding-left: 10px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .contacts {
+        row-gap: 10px;
+    }
+}

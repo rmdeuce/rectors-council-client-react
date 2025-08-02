@@ -1,0 +1,64 @@
+.contentContainer {
+    
+}
+
+.columnsContainer {
+    display: flex;
+    padding-top: 90px;
+    padding-bottom: 90px;
+    padding-left: 240px;
+    padding-right: 240px;
+}
+
+.leftColumn {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.rightColumn {
+    width: 20%;
+}
+
+.titleContainer {
+    border-bottom: 3px solid #186CAA;
+    margin-right: 100px;
+}
+
+.titleContainer h3 {
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.logoContainer {
+    display: flex;
+    justify-content: center;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    gap: 60px;
+    padding-right: 90px;
+}
+
+.textPreview {
+    padding-right: 30px;
+}
+
+.textPreview p {
+    font-weight: 500;
+    font-size: 16px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.goalsContainer {
+    display: flex;
+    justify-content: center;
+    padding-top: 90px;
+    padding-bottom: 150px;
+}
+
+.verticalAlignLogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

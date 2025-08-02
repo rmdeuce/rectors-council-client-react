@@ -1,0 +1,15 @@
+.linkContainer {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.link {
+    color: #186CAA;
+    font-size: 24px;
+}
+
+.isActive {
+    border-bottom: 2px solid #186CAA;
+    box-shadow: 0 4px #186CAA;
+}

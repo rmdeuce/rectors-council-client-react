@@ -1,0 +1,28 @@
+.container {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding-top: 48px;
+    padding-left: 50px;
+    padding-right: 50px;
+    width: 1450px;
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.title h3 {
+    font-size: 32px;
+    font-weight: 500;
+    padding-bottom: 36px;
+    border-bottom: 3px solid #186CAA;
+}
+
+.content {
+    padding-top: 35px;
+    padding-bottom: 48px;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.content ul li {
+    margin: 25px 0;
+}

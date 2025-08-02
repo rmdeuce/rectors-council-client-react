@@ -1,0 +1,31 @@
+.container {
+    width: 956px;
+    padding-top: 25px;
+    padding-right: 35px;
+}
+
+.titleContainer {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 10px;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 48px;
+}
+
+.allNews {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #186CAA;
+    font-weight: 400;
+}
+
+.news {
+    display: flex;
+    gap: 25px;
+    padding-top: 50px;
+    flex-wrap: wrap;
+}

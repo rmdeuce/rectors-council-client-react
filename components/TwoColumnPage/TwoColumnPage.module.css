@@ -1,0 +1,17 @@
+.columnsContainer {
+    display: flex;
+    padding-top: 90px;
+    padding-bottom: 90px;
+    padding-left: 240px;
+    padding-right: 240px;
+}
+
+.left {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.right {
+    width: 20%;
+}
